@@ -59,6 +59,11 @@ Each profile uses one of three modes.
 - You can look at the watched window, but your mouse and keyboard belong to the clicked app while it runs. Press the hotkey to stop.
 - When clicking stops, the watched window goes back to normal. If Clicker closes unexpectedly, it puts the window back the next time it starts.
 - **Show a preview of the clicked app** (on by default): a small live view of the clicked app, with the click count. Choose one of eight places around the screen from the grid. If the preview would cover the click spot, it moves somewhere else.
+- **Keys kept from the clicked app**: while watching, the keys on this list never reach the clicked app. Each profile has its own list.
+  - **Print Screen** is on the list to start with. It copies the whole screen to the clipboard. Paste it wherever you like.
+  - Other keys you add go to the watched window instead. For example, Up, Down, Page Up and Page Down can scroll a web page.
+  - **Add key** waits for you to press the key, and Esc cancels. Remove a key with its ×.
+  - Your start/stop hotkey and F7 can't be added, so they keep working.
 
 **Virtual mouse:** clicks inside one chosen window while you keep using your own mouse and keyboard. Clicker never moves your cursor or takes focus.
 - **Pick window** captures the window and the spot under the mouse after 3 seconds.
@@ -68,10 +73,10 @@ Each profile uses one of three modes.
 - Many apps, including most games, ignore these clicks (see Limits below). If yours does, use **Watch a window** instead.
 
 ### While clicking
-- **Always on top when active**: keeps Clicker above other windows while a profile is counting down or clicking.
+- **Always on top when active**: keeps Clicker above other windows while a profile is counting down or clicking. It isn't available while watching a window with the preview on.
 - **Show overlay when active** (on by default): a small "Clicker ▶ profile name" label at the top centre of the screen, with the click count, while a profile counts down, clicks or records. It ignores the mouse and never takes focus. It shows over games in windowed or borderless fullscreen mode, but not in exclusive fullscreen.
 
 ## Limits
-- **Apps running as administrator:** Windows blocks Clicker from clicking them, or from keeping them on top in watch mode, unless Clicker also runs as administrator. Right-click `clicker.exe` and choose **Run as administrator**.
+- **Apps running as administrator:** Windows blocks Clicker from clicking them, from keeping them on top in watch mode, or from keeping keys from them, unless Clicker also runs as administrator. Right-click `clicker.exe` and choose **Run as administrator**.
 - **Scaled displays:** positions are in physical screen pixels. **Pick** is the easiest way to get the right numbers.
 - **Virtual mouse:** apps that read the mouse directly, as many games do, ignore its clicks. Some other apps only react when **Hold duration** is 0. Some buttons ignore its clicks while another window covers them.
