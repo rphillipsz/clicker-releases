@@ -61,7 +61,7 @@ Each profile uses one of three modes.
 - **Show a preview of the clicked app** (on by default): a small live view of the clicked app, with the click count. Choose one of eight places around the screen from the grid. If the preview would cover the click spot, it moves somewhere else.
 - **Keys kept from the clicked app**: while watching, the keys on this list never reach the clicked app. Each profile has its own list.
   - **Print Screen** is on the list to start with. It copies the whole screen to the clipboard. Paste it wherever you like.
-  - Other keys you add go to the watched window instead. For example, Up, Down, Page Up and Page Down can scroll a web page.
+  - For other keys you add, the watched window gets the focus for a moment, the key is pressed there, and the focus goes back to the game. For example, Up, Down, Page Up and Page Down can scroll a web page, and Space or the arrow keys work in YouTube. A held key counts as one press.
   - **Add key** waits for you to press the key, and Esc cancels. Remove a key with its ×.
   - Your start/stop hotkey and F7 can't be added, so they keep working.
 
